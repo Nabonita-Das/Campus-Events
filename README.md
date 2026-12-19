@@ -2,7 +2,7 @@
 
 A web app where students find and join campus events, organizers manage them, and admins approve them.
 
-### [▶ Open the live app](https://nabonita-das.github.io/Campus-Events/) · [📄 Read the IEEE-style report](report/Campus_Event_Management_IEEE_Report.pdf)
+### [▶ Open the live app](https://nabonita-das.github.io/Campus-Events/) · [📄 Read the project report](report/Campus_Event_Management_System_Report.pdf)
 
 ![Home page](images/home.png)
 
